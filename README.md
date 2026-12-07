@@ -31,6 +31,13 @@ python tools/check_site.py --links
 $env:SITE_CONTACT_EMAIL = "..."; python tools/set_contact.py
 ```
 
+## Download numbers
+
+`data/stats.json` holds the release download counts of every public repo of chrisdfennell
+(not DTM Mods, a separate organization), Pickets' stars and the DTM-Mods repo count. The
+workflow `.github/workflows/stats.yml` rewrites it every six hours (or by hand: Actions >
+Download stats > Run workflow); `python tools/stats.py` does the same locally.
+
 ## Fonts and pictures
 
 Rajdhani (SIL Open Font License, `fonts/OFL.txt`), subset to the characters the page uses. The
