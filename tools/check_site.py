@@ -21,6 +21,7 @@ LINKS = ["https://pawbulo.us", "https://demo.pawbulo.us/#demo",
          "https://dtmmods.com", "https://chrisdfennell.github.io/Pickets/",
          "https://chrisdfennell.github.io/Skein/", "https://showthesteps.org",
          "https://chrisdfennell.github.io/cribbage-online/",
+         "https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps",
          "https://github.com/chrisdfennell?tab=repositories&language=monkey+c",
          "https://github.com/chrisdfennell", "https://www.youtube.com/@FennellSoftwareSolutions"]
 PLACEHOLDER = "mailto:CONTACT_EMAIL"
