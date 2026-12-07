@@ -16,7 +16,7 @@ export function createSeeds(canvas, { mode, count, boxFor }) {
   const ctx = canvas.getContext('2d');
   const full = mode === 'full';
   let W = 0, H = 0, aimed = { W: 0, H: 0 }, P = [], cache = {}, current = null, running = false, paused = false;
-  let wind = { x: -1e4, y: -1e4, vx: 0, vy: 0 }, magnet = null, drive = null, dim = false, overlay = null;
+  let wind = { x: -1e4, y: -1e4, vx: 0, vy: 0 }, magnet = null, drive = null, tinyT = null, lastOff = null, dim = false, overlay = null;
   let skyName = 'night', fade = 1;
   const sky = { top: [...SKIES.night.top], glow: [...SKIES.night.glow], ga: SKIES.night.ga, gy: SKIES.night.gy };
   const flies = Array.from({ length: 34 }, () => ({ x: Math.random(), y: Math.random(), p: Math.random() * 6.28, s: 0.3 + Math.random() * 0.7 }));
@@ -106,13 +106,15 @@ export function createSeeds(canvas, { mode, count, boxFor }) {
 
     let off = null;
     if (drive) { const u = (now - drive) / 5200; if (u > 1) drive = null; else off = -W * 0.15 + u * W * 1.3; }
-    const tiny = off !== null ? targetsFor('tinyTractor') : null;
+    const tiny = off !== null ? tinyT : null;
+    const ride = off !== null && lastOff !== null ? off - lastOff : 0;  // the tractor's move this frame
+    lastOff = off;
     const R = W * 0.085;
     let mi = 0;
     for (let i = 0; i < P.length; i++) {
       const p = P[i];
       let tx = p.hx, ty = p.hy, tc = p.tc;
-      if (tiny && i < 520) { const q = tiny[i % tiny.length]; tx = q[0] + off; ty = q[1]; tc = q[2]; }
+      if (tiny && i < 520) { const q = tiny[i]; tx = q[0] + off; ty = q[1]; tc = q[2]; p.x += ride; }  // ride along, so they settle instead of trailing
       else if (magnet && i % 5 === 0 && mi < 420) { const a = mi / 420 * 6.283 + t * 0.6; tx = magnet.x + Math.cos(a) * magnet.rx; ty = magnet.y + Math.sin(a) * magnet.ry; mi++; }
       if (p.delay > 0) p.delay--;
       const k = p.delay > 0 ? 0.003 : 0.013;
@@ -162,7 +164,12 @@ export function createSeeds(canvas, { mode, count, boxFor }) {
         if (d < R) { const q = 1 - d / R; p.vx += dx / d * q * 22 + (Math.random() - 0.5) * 4; p.vy += dy / d * q * 22 - 6 * q; p.delay = 40 + Math.random() * 80; } }
     },
     setMagnet(m) { magnet = full ? m : null; },
-    driveTractor() { if (full && !drive) { drive = performance.now(); return true; } return false; },
+    driveTractor() {
+      if (!full || drive) return false;
+      tinyT = assignTargets(targetsFor('tinyTractor'), 520);  // spread over the whole tractor, not its top rows
+      drive = performance.now(); lastOff = null;
+      return true;
+    },
     setSky(name) { skyName = name; fade = Math.min(fade, 0.99); wake(); },
     setDim(on) { dim = on; },
     setOverlay(fn) { overlay = fn; },
