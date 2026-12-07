@@ -1,0 +1,40 @@
+"""Tests for tools/stats.py (run: python -m unittest discover tests)."""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+from stats import summarize  # noqa: E402
+
+
+def repo(name, counts, fork=False, private=False):
+    return {"name": name, "fork": fork, "private": private,
+            "releases": [{"assets": [{"download_count": c} for c in release]} for release in counts]}
+
+
+class Summarize(unittest.TestCase):
+    def setUp(self):
+        self.out = summarize([
+            repo("Pickets", [[1000, 500], [264]]),
+            repo("Skein", [[1272]]),
+            repo("ForkedThing", [[999]], fork=True),
+            repo("Secret", [[50]], private=True),
+            repo("NoReleases", []),
+            repo("ZeroDownloads", [[0, 0]]),
+        ], pickets_stars=44, dtm_repos=41, now_iso="2026-12-06T21:00:00Z")
+
+    def test_counts_every_asset_of_every_release(self):
+        self.assertEqual(self.out["repos"]["Pickets"], 1764)
+        self.assertEqual(self.out["total"], 1764 + 1272)
+
+    def test_skips_forks_private_and_empty_repos(self):
+        self.assertEqual(set(self.out["repos"]), {"Pickets", "Skein"})
+
+    def test_keys(self):
+        self.assertEqual(set(self.out), {"updated", "total", "repos", "pickets_stars", "dtm_repos"})
+        self.assertEqual(self.out["updated"], "2026-12-06T21:00:00Z")
+        self.assertEqual((self.out["pickets_stars"], self.out["dtm_repos"]), (44, 41))
+
+
+if __name__ == "__main__":
+    unittest.main()
