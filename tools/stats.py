@@ -51,7 +51,7 @@ def main():
     repos = get("https://api.github.com/users/%s/repos?type=owner&per_page=100" % OWNER)
     for r in repos:
         r["releases"] = [] if r["fork"] else get("https://api.github.com/repos/%s/%s/releases?per_page=100" % (OWNER, r["name"]))
-    stars = next((r["stargazers_count"] for r in repos if r["name"] == "Pickets"), 0)
+    stars = next((r["stargazers_count"] for r in repos if r["name"] == "Pickets"), None)  # None keeps the star slot hidden
     dtm = get("https://api.github.com/orgs/DTM-Mods").get("public_repos", 0)
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     stats = summarize(repos, stars, dtm, now)

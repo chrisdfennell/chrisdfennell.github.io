@@ -31,6 +31,7 @@ main { position: relative; z-index: 2; }
 .sec { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; scroll-snap-align: start; padding: 5rem var(--pad); }
 .t { width: min(40rem, 42vw); transition: opacity .8s, transform .8s cubic-bezier(.2, .9, .2, 1); }
 .js .sec:not(.on) .t { opacity: .08; transform: translateX(-2vw); }
+.js .sec:focus-within .t { opacity: 1; transform: none; }
 
 .k { margin: 0; font-size: .95rem; letter-spacing: .16em; text-transform: uppercase; color: var(--frond); }
 .k.paid { color: var(--bloom); }
@@ -60,9 +61,9 @@ h2 { font-size: clamp(2.6rem, 5vw, 5.6rem); line-height: .92; margin: .4rem 0 0;
 
 .down { position: absolute; left: var(--pad); bottom: 2.2rem; font-size: .9rem; letter-spacing: .24em; text-transform: uppercase; color: var(--frond); animation: bob 1.6s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(.4rem); } }
-footer { position: absolute; left: var(--pad); bottom: 1.6rem; font-size: .8rem; color: #96c96e99; letter-spacing: .08em; text-transform: uppercase; }
+footer { position: absolute; left: var(--pad); bottom: 1.6rem; font-size: .8rem; color: var(--mist); letter-spacing: .08em; text-transform: uppercase; }
 
-.sky { position: fixed; right: var(--pad); bottom: 1.4rem; z-index: 4; display: flex; gap: .35rem; align-items: center; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: #96c96e99; }
+.sky { position: fixed; right: var(--pad); bottom: 1.4rem; z-index: 4; display: flex; gap: .35rem; align-items: center; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mist); }
 .sky[hidden] { display: none; }
 .sky button { font: 600 .75rem Rajdhani, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--mist); background: #0E1C1699; border: 1px solid #96c96e33; border-radius: 99px; padding: .2rem .65rem; cursor: pointer; }
 .sky button[aria-pressed="true"] { background: var(--frond); color: var(--ink); }
@@ -70,7 +71,7 @@ footer { position: absolute; left: var(--pad); bottom: 1.6rem; font-size: .8rem;
 .score { position: fixed; right: var(--pad); top: 5rem; z-index: 3; font-weight: 700; font-size: 2rem; color: var(--bloom); text-align: right; opacity: 0; transition: opacity .4s; pointer-events: none; }
 .score small { display: block; font-size: .85rem; color: var(--mist); letter-spacing: .1em; text-transform: uppercase; }
 .score.on { opacity: 1; }
-.toast { position: fixed; left: 50%; top: 4.6rem; z-index: 5; transform: translate(-50%, -.6rem); font-weight: 700; color: var(--ink); background: var(--bloom); padding: .35rem 1.1rem; border-radius: 99px; opacity: 0; transition: all .4s; pointer-events: none; white-space: nowrap; }
+.toast { position: fixed; left: 50%; top: 4.6rem; z-index: 5; transform: translate(-50%, -.6rem); font-weight: 700; color: var(--ink); background: var(--bloom); padding: .35rem 1.1rem; border-radius: 99px; opacity: 0; transition: all .4s; pointer-events: none; width: max-content; max-width: calc(100vw - 2rem); text-align: center; }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* Phones and narrow tablets: the picture fills the top of each section, the text sits under it. */
@@ -83,9 +84,9 @@ footer { position: absolute; left: var(--pad); bottom: 1.6rem; font-size: .8rem;
   .meta b { font-size: 1.5rem; }
   .down { left: 2.6rem; bottom: 1.4rem; }
   footer { left: 2.6rem; bottom: 1.2rem; }
-  .sky { right: 1rem; bottom: .8rem; }
+  .sky { right: 1rem; top: 3.9rem; bottom: auto; }  /* clear of the footer and the chips */
   .sky span { display: none; }
-  .score { top: 4rem; right: 1.25rem; }
+  .score { top: 6.2rem; right: 1.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -102,5 +103,5 @@ footer { position: absolute; left: var(--pad); bottom: 1.6rem; font-size: .8rem;
 .dl-top { list-style: none; counter-reset: top; margin: .5rem 0 0; padding: 0; display: grid; gap: .15rem; font-size: 1rem; color: var(--mist); }
 .dl-top li { counter-increment: top; }
 .dl-top li::before { content: counter(top) "  "; color: var(--bloom); font-weight: 700; }
-.dl-age { margin: .6rem 0 0; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: #96c96e99; }
+.dl-age { margin: .6rem 0 0; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--mist); }
 .n-dl::before { content: "  ↓ "; color: var(--bloom); }

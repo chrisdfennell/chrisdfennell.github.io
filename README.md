@@ -37,6 +37,7 @@ $env:SITE_CONTACT_EMAIL = "..."; python tools/set_contact.py
 (not DTM Mods, a separate organization), Pickets' stars and the DTM-Mods repo count. The
 workflow `.github/workflows/stats.yml` rewrites it every six hours (or by hand: Actions >
 Download stats > Run workflow); `python tools/stats.py` does the same locally.
+The workflow commits to `main` whenever the counts change, so run `git pull` before you push.
 
 ## Fonts and pictures
 

@@ -51,11 +51,18 @@ test('a fresh file says minutes', async () => {
   assert.equal(doc.els['.dl-age'].textContent, 'updated 25 minutes ago');
 });
 
+test('an old file says days', async () => {
+  const doc = fakeDoc();
+  await fillLiveNumbers(doc, ok({ ...STATS, updated: '2026-11-26T21:00:00Z' }), NOW);
+  assert.equal(doc.els['.dl-age'].textContent, 'updated 10 days ago');
+});
+
 for (const [why, fetchFn] of [
   ['the request fails', async () => { throw new Error('offline'); }],
   ['the file is missing', async () => ({ ok: false, json: async () => ({}) })],
   ['the file is not JSON', async () => ({ ok: true, json: async () => { throw new SyntaxError('bad'); } })],
   ['the file has no numbers', ok({ message: 'nope' })],
+  ['the file is null', ok(null)],
 ]) {
   test(`nothing shows when ${why}`, async () => {
     const doc = fakeDoc();

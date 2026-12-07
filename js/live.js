@@ -7,7 +7,8 @@ function age(updated, now) {
   const minutes = Math.max(0, Math.round((now - Date.parse(updated)) / 60000));
   if (minutes < 60) return `updated ${minutes} minute${minutes === 1 ? '' : 's'} ago`;
   const hours = Math.round(minutes / 60);
-  return `updated ${hours} hour${hours === 1 ? '' : 's'} ago`;
+  if (hours < 48) return `updated ${hours} hour${hours === 1 ? '' : 's'} ago`;
+  return `updated ${Math.round(hours / 24)} days ago`;
 }
 
 export async function fillLiveNumbers(doc, fetchFn = fetch, now = Date.now()) {
@@ -19,6 +20,7 @@ export async function fillLiveNumbers(doc, fetchFn = fetch, now = Date.now()) {
   } catch {
     return;
   }
+  if (!s || typeof s !== 'object') return;
   const num = v => typeof v === 'number' && Number.isFinite(v);
 
   if (num(s.pickets_stars)) { doc.querySelector('.n-pickets').textContent = '★ ' + s.pickets_stars; doc.querySelector('[data-live="pickets"]').hidden = false; }

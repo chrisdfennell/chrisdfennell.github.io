@@ -15,7 +15,7 @@ const clamp = (v, m) => Math.max(-m, Math.min(m, v));
 export function createSeeds(canvas, { mode, count, boxFor }) {
   const ctx = canvas.getContext('2d');
   const full = mode === 'full';
-  let W = 0, H = 0, P = [], cache = {}, current = null, running = false, paused = false;
+  let W = 0, H = 0, aimed = { W: 0, H: 0 }, P = [], cache = {}, current = null, running = false, paused = false;
   let wind = { x: -1e4, y: -1e4, vx: 0, vy: 0 }, magnet = null, drive = null, dim = false, overlay = null;
   let skyName = 'night', fade = 1;
   const sky = { top: [...SKIES.night.top], glow: [...SKIES.night.glow], ga: SKIES.night.ga, gy: SKIES.night.gy };
@@ -53,13 +53,16 @@ export function createSeeds(canvas, { mode, count, boxFor }) {
     W = canvas.clientWidth; H = canvas.clientHeight;
     canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    cache = {};
     if (!P.length) {
       const [bx, by] = base();
       const grow = Math.min(2, Math.max(1, W / 1300));  // bigger blooms on big screens
       P = Array.from({ length: count }, () => ({ x: bx, y: by, vx: 0, vy: 0, c: [...FROND], tc: FROND, s: (0.7 + Math.random() * 1.1) * grow, delay: 0, hx: bx, hy: by }));
     }
-    if (current) aim(current, false);
+    // A phone's toolbar showing or hiding changes only the height a little: keep the picture where it is.
+    if (W !== aimed.W || Math.abs(H - aimed.H) >= 150) {
+      cache = {}; aimed = { W, H };
+      if (current) aim(current, false);
+    }
     wake();
   }
 

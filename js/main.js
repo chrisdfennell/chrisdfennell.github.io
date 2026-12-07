@@ -12,9 +12,9 @@ const grow = document.querySelector('.rail .grow');
 const mode = motionMode(matchMedia('(prefers-reduced-motion: reduce)').matches, location.search);
 
 // The picture's part of the window: the right side on a desktop, the top on a phone.
-const boxFor = (W, H) => (W >= 760 ? { x: W * 0.46, y: 0, w: W * 0.52, h: H } : { x: 0, y: 56, w: W, h: H * 0.45 - 56 });
+const boxFor = (W, H) => (W >= 760 ? { x: W * 0.46, y: 0, w: W * 0.52, h: H } : { x: 0, y: 56, w: W, h: Math.max(1, H * 0.45 - 56) });
 
-await document.fonts.load('700 40px Rajdhani');  // the FSS letters are drawn with it
+await document.fonts.load('700 40px Rajdhani').catch(() => {});  // the FSS letters are drawn with it; a fallback font is fine
 const seeds = createSeeds(canvas, { mode, count: particleCount(innerWidth), boxFor });
 
 let current = -1;
@@ -44,7 +44,8 @@ addEventListener('pointermove', e => {
 }, { passive: true });
 const calm = () => { lastX = lastY = null; seeds.clearWind(); };
 addEventListener('pointerup', e => { if (e.pointerType === 'touch') calm(); });
-document.addEventListener('pointerleave', calm);
+addEventListener('pointercancel', calm);  // a drag that became a scroll
+document.documentElement.addEventListener('pointerleave', calm);
 
 // No work while the tab is hidden.
 document.addEventListener('visibilitychange', () => seeds.pause(document.hidden));
@@ -106,14 +107,14 @@ if (full) {
   addEventListener('keydown', e => {
     if (e.target.closest?.('input, textarea, [contenteditable]') || e.key.length !== 1) return;
     typed = (typed + e.key.toLowerCase()).slice(-7);
-    if (typed === 'tractor' && seeds.driveTractor()) toast('🚜 Coming through!');
+    if (typed === 'tractor' && seeds.driveTractor()) toast('Coming through!');
   });
 
   // GameLaunch plays like a game: 20 seconds of catching seeds.
   const play = document.querySelector('.play'), scoreEl = document.querySelector('.score');
   const keys = { left: false, right: false };
   let game = null, pointerX = null;
-  play.hidden = false;
+  play.hidden = matchMedia('(pointer: coarse)').matches;  // steered by mouse or arrow keys; a finger drag scrolls
   addEventListener('pointermove', e => { pointerX = e.clientX; }, { passive: true });
   addEventListener('keydown', e => {
     if (!game) return;
