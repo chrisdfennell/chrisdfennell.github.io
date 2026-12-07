@@ -110,6 +110,8 @@ def check_search_files():
         sitemap = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
     except OSError as e:
         return ["missing: %s" % e.filename]
+    if 'name="google-site-verification"' not in open(os.path.join(ROOT, "index.html"), encoding="utf-8").read():
+        problems.append("the Search Console verification tag is missing")
     if "Sitemap: %ssitemap.xml" % SITE not in robots:
         problems.append("robots.txt does not name the sitemap")
     if re.search(r"^\s*Disallow:\s*\S", robots, re.M):
