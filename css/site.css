@@ -96,10 +96,11 @@ footer { position: absolute; left: var(--pad); bottom: 1.6rem; font-size: .8rem;
 }
 
 /* Downloads, from data/stats.json */
-.dl[hidden], .n-dl[hidden], [data-live][hidden] { display: none; }
+.dl[hidden], .dl-garmin[hidden], .n-dl[hidden], [data-live][hidden] { display: none; }
 .dl { margin-top: 1.1rem; }
 .dl-big { margin: 0; font-size: clamp(1.1rem, 1.6vw, 1.35rem); color: var(--mist); }
 .dl-big b { font-size: clamp(2.2rem, 3.6vw, 3.4rem); color: var(--cream); margin-right: .35rem; font-variant-numeric: tabular-nums; }
+.dl-garmin { margin: .25rem 0 0; font-size: 1rem; color: var(--bloom); }
 .dl-top { list-style: none; counter-reset: top; margin: .5rem 0 0; padding: 0; display: grid; gap: .15rem; font-size: 1rem; color: var(--mist); }
 .dl-top li { counter-increment: top; }
 .dl-top li::before { content: counter(top) "  "; color: var(--bloom); font-weight: 700; }

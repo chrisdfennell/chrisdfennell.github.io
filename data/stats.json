@@ -1,5 +1,6 @@
 {
  "dtm_repos": 41,
+ "garmin_installs": 2860,
  "pickets_stars": 44,
  "repos": {
   "Abyss-Watchface": 3,
@@ -17,7 +18,7 @@
   "OpenCommand": 2,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 1765,
+  "Pickets": 1769,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
   "Skein": 1272,
@@ -31,10 +32,10 @@
   "WoWAddonIDE": 45,
   "WristDex": 11,
   "claude-b-gone": 3,
-  "lumina": 491,
+  "lumina": 492,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 5298,
- "updated": "2026-12-07T02:17:39Z"
+ "total": 5303,
+ "updated": "2026-12-07T02:49:02Z"
 }

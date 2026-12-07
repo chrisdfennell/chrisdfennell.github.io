@@ -35,6 +35,11 @@ export async function fillLiveNumbers(doc, fetchFn = fetch, now = Date.now()) {
     return li;
   }));
   if (s.updated && !Number.isNaN(Date.parse(s.updated))) doc.querySelector('.dl-age').textContent = age(s.updated, now);
+  if (num(s.garmin_installs) && s.garmin_installs > 0) {
+    const g = doc.querySelector('.dl-garmin');
+    g.textContent = `${formatCount(s.garmin_installs)}+ installs on the Garmin Connect IQ store`;
+    g.hidden = false;
+  }
   for (const el of doc.querySelectorAll('.n-dl')) {
     const n = s.repos[el.dataset.repo];
     if (num(n)) { el.textContent = formatCount(n); el.hidden = false; }

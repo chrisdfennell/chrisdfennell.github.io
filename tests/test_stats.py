@@ -21,7 +21,7 @@ class Summarize(unittest.TestCase):
             repo("Secret", [[50]], private=True),
             repo("NoReleases", []),
             repo("ZeroDownloads", [[0, 0]]),
-        ], pickets_stars=44, dtm_repos=41, now_iso="2026-12-06T21:00:00Z")
+        ], pickets_stars=44, dtm_repos=41, now_iso="2026-12-06T21:00:00Z", garmin_counts=[1000, 100, 10, 0])
 
     def test_counts_every_asset_of_every_release(self):
         self.assertEqual(self.out["repos"]["Pickets"], 1764)
@@ -31,9 +31,16 @@ class Summarize(unittest.TestCase):
         self.assertEqual(set(self.out["repos"]), {"Pickets", "Skein"})
 
     def test_keys(self):
-        self.assertEqual(set(self.out), {"updated", "total", "repos", "pickets_stars", "dtm_repos"})
+        self.assertEqual(set(self.out), {"updated", "total", "repos", "pickets_stars", "dtm_repos", "garmin_installs"})
         self.assertEqual(self.out["updated"], "2026-12-06T21:00:00Z")
         self.assertEqual((self.out["pickets_stars"], self.out["dtm_repos"]), (44, 41))
+
+    def test_garmin_installs_is_the_sum_of_the_store_floors(self):
+        self.assertEqual(self.out["garmin_installs"], 1110)
+
+    def test_no_garmin_line_when_the_store_failed(self):
+        out = summarize([], None, 0, "2026-12-06T21:00:00Z", garmin_counts=None)
+        self.assertNotIn("garmin_installs", out)
 
 
 if __name__ == "__main__":

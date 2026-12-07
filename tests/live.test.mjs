@@ -9,7 +9,7 @@ function fakeDoc() {
   const els = {
     '.n-pickets': make({ hidden: false }), '.n-dtm': make({ hidden: false }),
     '[data-live="pickets"]': make(), '[data-live="dtm"]': make(), '.dl': make(),
-    '.dl-total': make({ hidden: false }), '.dl-top': make({ hidden: false }), '.dl-age': make({ hidden: false }),
+    '.dl-total': make({ hidden: false }), '.dl-top': make({ hidden: false }), '.dl-age': make({ hidden: false }), '.dl-garmin': make(),
   };
   const chips = [make({ dataset: { repo: 'Pickets' } }), make({ dataset: { repo: 'Skein' } }), make({ dataset: { repo: 'Nope' } })];
   return {
@@ -22,7 +22,7 @@ function fakeDoc() {
 
 const NOW = Date.parse('2026-12-06T21:00:00Z');
 const STATS = {
-  updated: '2026-12-06T18:00:00Z', total: 5297, pickets_stars: 44, dtm_repos: 41,
+  updated: '2026-12-06T18:00:00Z', total: 5297, garmin_installs: 2860, pickets_stars: 44, dtm_repos: 41,
   repos: { Pickets: 1764, Skein: 1272, LabbyTwo: 1328, lumina: 491, FS25_CourseCorrect: 15, Penumbra: 4 },
 };
 const ok = body => async () => ({ ok: true, json: async () => body });
@@ -43,6 +43,16 @@ test('fills every number from the stats file', async () => {
   assert.equal(doc.chips[1].hidden, false);
   assert.equal(doc.chips[2].hidden, true, 'a repo not in the file stays hidden');
   assert.equal(e['.dl-age'].textContent, 'updated 3 hours ago');
+  assert.equal(e['.dl-garmin'].textContent, '2,860+ installs on the Garmin Connect IQ store');
+  assert.equal(e['.dl-garmin'].hidden, false);
+});
+
+test('no Garmin line without the store number', async () => {
+  const doc = fakeDoc();
+  const { garmin_installs, ...rest } = STATS;
+  await fillLiveNumbers(doc, ok(rest), NOW);
+  assert.equal(doc.els['.dl-garmin'].hidden, true);
+  assert.equal(doc.els['.dl'].hidden, false);
 });
 
 test('a fresh file says minutes', async () => {
@@ -67,7 +77,7 @@ for (const [why, fetchFn] of [
   test(`nothing shows when ${why}`, async () => {
     const doc = fakeDoc();
     await fillLiveNumbers(doc, fetchFn, NOW);
-    for (const key of ['[data-live="pickets"]', '[data-live="dtm"]', '.dl']) assert.equal(doc.els[key].hidden, true, key);
+    for (const key of ['[data-live="pickets"]', '[data-live="dtm"]', '.dl', '.dl-garmin']) assert.equal(doc.els[key].hidden, true, key);
     assert.ok(doc.chips.every(c => c.hidden));
     for (const el of Object.values(doc.els)) assert.doesNotMatch(el.textContent, /…|undefined|NaN/);
   });
