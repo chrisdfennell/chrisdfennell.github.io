@@ -1,4 +1,4 @@
-"""Checks index.html: the sections, the headings, the links and the meta tags.
+"""Checks index.html (the sections, the headings, the links and the meta tags), robots.txt and sitemap.xml.
 
     python tools/check_site.py              # structure only (offline)
     python tools/check_site.py --links      # also: every http(s) link answers
@@ -7,6 +7,7 @@
 The page must read in full without JavaScript, so everything checked here is plain HTML.
 """
 import os
+import re
 import sys
 import urllib.request
 from html.parser import HTMLParser
@@ -35,6 +36,7 @@ class Page(HTMLParser):
         super().__init__()
         self.sections, self.hrefs, self.metas, self.icons, self.headings = [], [], {}, [], []
         self.lang, self.text, self._heading = None, [], None
+        self.canonical = None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -48,6 +50,8 @@ class Page(HTMLParser):
             self.metas[a["property"]] = a.get("content")
         if tag == "link" and "icon" in (a.get("rel") or ""):
             self.icons.append(a.get("href"))
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical = a.get("href")
         if tag in ("h1", "h2"):
             self._heading = []
 
@@ -92,6 +96,28 @@ def check_structure(page):
     for href in page.icons:
         if not os.path.exists(os.path.join(ROOT, href)):
             problems.append("icon file missing: %s" % href)
+    if page.canonical != SITE:
+        problems.append("canonical link is %r" % page.canonical)
+    return problems
+
+
+def check_search_files():
+    """robots.txt lets every crawler in (it covers the project sites too) and names the sitemap;
+    the sitemap starts with the home page and lists only addresses on this site."""
+    problems = []
+    try:
+        robots = open(os.path.join(ROOT, "robots.txt"), encoding="utf-8").read()
+        sitemap = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
+    except OSError as e:
+        return ["missing: %s" % e.filename]
+    if "Sitemap: %ssitemap.xml" % SITE not in robots:
+        problems.append("robots.txt does not name the sitemap")
+    if re.search(r"^\s*Disallow:\s*\S", robots, re.M):
+        problems.append("robots.txt blocks something")
+    locs = re.findall(r"<loc>([^<]+)</loc>", sitemap)
+    if not locs or locs[0] != SITE:
+        problems.append("sitemap does not start with %s" % SITE)
+    problems += ["sitemap address off the site: %s" % u for u in locs if not u.startswith(SITE)]
     return problems
 
 
@@ -110,7 +136,7 @@ def check_links(page):
 
 def main(args):
     page = read_page()
-    problems = check_structure(page)
+    problems = check_structure(page) + check_search_files()
     if "--links" in args:
         problems += check_links(page)
     if "--published" in args and PLACEHOLDER in page.hrefs:
