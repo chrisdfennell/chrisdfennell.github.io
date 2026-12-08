@@ -16,16 +16,16 @@
   "LANFileSharing": 20,
   "LabbyTwo": 1328,
   "MyPersonalGit": 14,
-  "OpenCommand": 4,
+  "OpenCommand": 5,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 1859,
+  "Pickets": 1876,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
   "Skein": 1272,
   "Spring-Watchface": 10,
   "StarSpangledBanner-Watchface": 2,
-  "StatPanel": 74,
+  "StatPanel": 76,
   "SummerTime-Watchface": 7,
   "Tamawatchi": 18,
   "TankAddon": 7,
@@ -33,10 +33,10 @@
   "WoWAddonIDE": 49,
   "WristDex": 11,
   "claude-b-gone": 3,
-  "lumina": 505,
+  "lumina": 510,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 5434,
- "updated": "2026-12-08T10:54:44Z"
+ "total": 5459,
+ "updated": "2026-12-08T23:30:52Z"
 }
