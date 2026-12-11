@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://chrisdfennell.github.io/"
-SECTIONS = [("home", "mark"), ("pawbulous", "paw"), ("gamelaunch", "controller"),
+SECTIONS = [("home", "mark"), ("pawbulous", "paw"), ("gamelaunch", "controller"), ("no-bucks-given", "bush"),
             ("dtm-mods", "tractor"), ("free", "seeds"), ("contact", "badge")]
 HEADINGS = ["Software,", "Pawbulous", "GameLaunch", "DTM Mods", "Take a seed.", "Let's build"]
 LINKS = ["https://pawbulo.us", "https://demo.pawbulo.us/#demo",

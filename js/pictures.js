@@ -65,6 +65,22 @@ const DRAW = {
     ctx.fillRect(cx + s * 0.15, cy - s * 0.35, s * 0.35, s * 0.14);
     ctx.globalCompositeOperation = 'source-over';
   },
+  // No Bucks Given: a round, fed-up bush on two little legs.
+  bush(ctx, b, S) {
+    const cx = b.x + b.w * 0.5, cy = b.y + b.h * 0.52, s = S * 0.13;
+    ctx.fillStyle = rgb(FROND);
+    for (const [x, y, r] of [[0, 0, 1.9], [-1.5, 0.5, 1.2], [1.5, 0.5, 1.2], [-1.1, -1.2, 1.1], [1.1, -1.2, 1.1], [0, -1.8, 1.0], [-2.1, -0.4, 0.8], [2.1, -0.4, 0.8]]) {
+      ctx.beginPath(); ctx.arc(cx + x * s, cy + y * s, r * s, 0, 6.29); ctx.fill();
+    }
+    ctx.fillRect(cx - s * 0.75, cy + s * 1.6, s * 0.3, s * 1.1);
+    ctx.fillRect(cx + s * 0.45, cy + s * 1.6, s * 0.3, s * 1.1);
+    ctx.fillStyle = rgb(BLOOM);
+    for (const x of [-0.65, 0.65]) { ctx.beginPath(); ctx.arc(cx + x * s, cy - s * 0.2, s * 0.42, 0, 6.29); ctx.fill(); }
+    ctx.strokeStyle = rgb(CREAM); ctx.lineWidth = s * 0.22; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(cx - s * 1.15, cy - s * 0.95); ctx.lineTo(cx - s * 0.25, cy - s * 0.6); ctx.stroke();   // the brows: had enough
+    ctx.beginPath(); ctx.moveTo(cx + s * 1.15, cy - s * 0.95); ctx.lineTo(cx + s * 0.25, cy - s * 0.6); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx - s * 0.5, cy + s * 0.75); ctx.lineTo(cx + s * 0.5, cy + s * 0.75); ctx.stroke();
+  },
   tractor(ctx, b, S) { const s = S * 0.1; tractor(ctx, b.x + b.w * 0.5 - s * 3.25, b.y + b.h * 0.82, s); },
   seeds(ctx, b, S) {
     SEED_SPOTS.forEach(([x, y, h], i) =>

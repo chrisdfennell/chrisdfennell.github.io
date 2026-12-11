@@ -27,7 +27,7 @@ function onScroll() {
   secs.forEach((s, i) => s.classList.toggle('on', i === k));
   buds.forEach((b, i) => b.classList.toggle('on', i <= k));
   const id = secs[k].id;
-  navLinks.forEach(a => a.classList.toggle('on', a.hash === '#' + id || (id === 'gamelaunch' && a.hash === '#pawbulous')));
+  navLinks.forEach(a => a.classList.toggle('on', a.hash === '#' + id || ((id === 'gamelaunch' || id === 'no-bucks-given') && a.hash === '#pawbulous')));
   seeds.show(secs[k].dataset.picture);
 }
 addEventListener('scroll', onScroll, { passive: true });
