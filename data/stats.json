@@ -1,5 +1,5 @@
 {
- "dtm_repos": 41,
+ "dtm_repos": 42,
  "garmin_installs": 2860,
  "pickets_stars": 44,
  "repos": {
@@ -16,16 +16,16 @@
   "LANFileSharing": 21,
   "LabbyTwo": 1328,
   "MyPersonalGit": 14,
-  "OpenCommand": 7,
+  "OpenCommand": 10,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 1981,
+  "Pickets": 2014,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
-  "Skein": 1335,
+  "Skein": 1346,
   "Spring-Watchface": 10,
   "StarSpangledBanner-Watchface": 2,
-  "StatPanel": 91,
+  "StatPanel": 96,
   "SummerTime-Watchface": 7,
   "Tamawatchi": 18,
   "TankAddon": 7,
@@ -33,10 +33,10 @@
   "WoWAddonIDE": 49,
   "WristDex": 11,
   "claude-b-gone": 3,
-  "lumina": 533,
+  "lumina": 536,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 5668,
- "updated": "2026-12-11T14:59:01Z"
+ "total": 5723,
+ "updated": "2026-12-12T09:30:18Z"
 }
