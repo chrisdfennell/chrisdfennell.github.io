@@ -19,7 +19,7 @@
   "OpenCommand": 10,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 2136,
+  "Pickets": 2137,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
   "Skein": 1378,
@@ -32,12 +32,12 @@
   "WinterTime-Watchface": 4,
   "WoWAddonIDE": 50,
   "WristDex": 11,
-  "ballast-windows": 2,
+  "ballast-windows": 11,
   "claude-b-gone": 3,
   "lumina": 554,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 5933,
- "updated": "2026-12-15T13:22:09Z"
+ "total": 5943,
+ "updated": "2026-12-15T13:54:10Z"
 }
