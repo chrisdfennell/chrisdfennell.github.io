@@ -1,10 +1,10 @@
 {
  "dtm_repos": 42,
  "garmin_installs": 2860,
- "pickets_stars": 44,
+ "pickets_stars": 45,
  "repos": {
   "Abyss-Watchface": 3,
-  "Aether": 2,
+  "Aether": 16,
   "AutumnTime-Watchface": 9,
   "Christmas_Joy": 5,
   "CyberpunkBinary": 18,
@@ -19,10 +19,10 @@
   "OpenCommand": 10,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 2165,
+  "Pickets": 2176,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
-  "Skein": 1422,
+  "Skein": 1441,
   "Spring-Watchface": 10,
   "StarSpangledBanner-Watchface": 2,
   "StatPanel": 102,
@@ -32,12 +32,12 @@
   "WinterTime-Watchface": 4,
   "WoWAddonIDE": 50,
   "WristDex": 11,
-  "ballast-windows": 15,
+  "ballast-windows": 21,
   "claude-b-gone": 3,
-  "lumina": 564,
+  "lumina": 570,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 6034,
- "updated": "2026-12-16T08:30:44Z"
+ "total": 6090,
+ "updated": "2026-12-16T21:00:59Z"
 }
