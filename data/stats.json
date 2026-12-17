@@ -19,13 +19,13 @@
   "OpenCommand": 10,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 2209,
+  "Pickets": 2221,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
   "Skein": 1478,
   "Spring-Watchface": 10,
   "StarSpangledBanner-Watchface": 2,
-  "StatPanel": 102,
+  "StatPanel": 103,
   "SummerTime-Watchface": 7,
   "Tamawatchi": 18,
   "TankAddon": 8,
@@ -34,10 +34,10 @@
   "WristDex": 11,
   "ballast-windows": 21,
   "claude-b-gone": 3,
-  "lumina": 576,
+  "lumina": 580,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 6167,
- "updated": "2026-12-17T05:47:18Z"
+ "total": 6184,
+ "updated": "2026-12-17T12:57:10Z"
 }
