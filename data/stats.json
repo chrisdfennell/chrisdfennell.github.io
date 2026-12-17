@@ -8,7 +8,7 @@
   "AutumnTime-Watchface": 9,
   "Christmas_Joy": 5,
   "CyberpunkBinary": 18,
-  "FS25_CourseCorrect": 16,
+  "FS25_CourseCorrect": 17,
   "FileSizeAnalyzerGUI": 40,
   "Goat-Watchface": 2,
   "GridRecon": 7,
@@ -16,10 +16,10 @@
   "LANFileSharing": 21,
   "LabbyTwo": 1362,
   "MyPersonalGit": 14,
-  "OpenCommand": 10,
+  "OpenCommand": 12,
   "PassedNote-Watchface": 8,
   "Penumbra": 4,
-  "Pickets": 2221,
+  "Pickets": 2252,
   "Sanctuary-Watchface": 5,
   "SentryKey": 73,
   "Skein": 1478,
@@ -32,12 +32,12 @@
   "WinterTime-Watchface": 4,
   "WoWAddonIDE": 50,
   "WristDex": 11,
-  "ballast-windows": 21,
+  "ballast-windows": 24,
   "claude-b-gone": 3,
-  "lumina": 580,
+  "lumina": 583,
   "med-minder": 28,
   "nimbus-watchface": 5
  },
- "total": 6184,
- "updated": "2026-12-17T12:57:10Z"
+ "total": 6224,
+ "updated": "2026-12-17T22:00:43Z"
 }
