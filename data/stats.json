@@ -19,9 +19,9 @@
   "OpenCommand": 13,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 2480,
+  "Pickets": 2502,
   "Sanctuary-Watchface": 8,
-  "SentryKey": 84,
+  "SentryKey": 85,
   "Skein": 1570,
   "Spring-Watchface": 16,
   "StarSpangledBanner-Watchface": 14,
@@ -35,10 +35,10 @@
   "ballast-windows": 29,
   "claude-b-gone": 3,
   "goatload": 10,
-  "lumina": 721,
+  "lumina": 726,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 6831,
- "updated": "2026-12-21T15:05:34Z"
+ "total": 6859,
+ "updated": "2026-12-22T00:30:13Z"
 }
