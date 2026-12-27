@@ -28,10 +28,10 @@ jobs:
       - name: Commit when the numbers changed
         run: |
           # Only the counts matter; a new "updated" time alone is no reason to commit.
-          if git diff --quiet -I '"updated"' -- data/stats.json; then echo "no change"; exit 0; fi
+          if git diff --quiet -I '"updated"' -- data/stats.json && [ -z "$(git status --porcelain img/badges)" ]; then echo "no change"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stats.json
+          git add data/stats.json img/badges
           git commit -m "Update download stats"
           git pull --rebase
           git push
