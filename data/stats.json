@@ -1,6 +1,10 @@
 {
  "dtm_repos": 42,
  "garmin_installs": 2860,
+ "pickets": {
+  "issues": 0,
+  "release": "v1.19.1"
+ },
  "pickets_stars": 47,
  "repos": {
   "Abyss-Watchface": 11,
@@ -19,10 +23,10 @@
   "OpenCommand": 15,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3042,
+  "Pickets": 3095,
   "Sanctuary-Watchface": 14,
   "SentryKey": 85,
-  "Skein": 1614,
+  "Skein": 1616,
   "Spring-Watchface": 16,
   "StarSpangledBanner-Watchface": 14,
   "StatPanel": 106,
@@ -35,10 +39,10 @@
   "ballast-windows": 31,
   "claude-b-gone": 3,
   "goatload": 22,
-  "lumina": 759,
+  "lumina": 760,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7526,
- "updated": "2026-12-27T13:08:32Z"
+ "total": 7582,
+ "updated": "2026-12-27T20:50:07Z"
 }

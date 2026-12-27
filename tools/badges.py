@@ -10,10 +10,14 @@ Runs right after tools/stats.py in the workflow, or by hand:
 import json
 import os
 import sys
+from xml.sax.saxutils import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "img", "badges")
 INK, FROND, BLOOM, DEEP, MIST = "#0E1C16", "#96C96E", "#F2C94C", "#4F9A50", "#CFD8C8"
+# What Pickets is made of and runs on: (file, bold, beside it, color).
+PICKETS = [("net", ".NET 8", "C#", FROND), ("wpf", "WPF", "desktop app", FROND), ("windows", "Windows", "10 & 11", BLOOM),
+           ("arch", "x64 & ARM64", "PCs", BLOOM), ("license", "MIT", "license", DEEP)]
 SMALL = ["Pickets", "LabbyTwo", "Skein", "lumina", "ballast-windows"]
 
 
@@ -41,6 +45,7 @@ def badge(f, number, label, color, big):
     b, x = write(f["semi"], label, x + (8 if big else 5), base - (0 if big else 0.4), small, MIST)
     w = round(x + pad - 2)
     r = 7 if big else 5
+    number, label = escape(number), escape(label)
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" aria-label="%s %s">'
             '<title>%s %s</title><clipPath id="p"><rect width="%d" height="%d" rx="%d"/></clipPath>'
             '<g clip-path="url(#p)"><rect width="%d" height="%d" fill="%s"/><rect width="%s" height="%d" fill="%s"/></g>%s%s</svg>\n'
@@ -60,6 +65,15 @@ def all_badges(stats, f):
     for name in SMALL:
         if name in stats["repos"]:
             out[name.lower()] = badge(f, n(stats["repos"][name]), "downloads", FROND, False)
+    for file, bold, beside, color in PICKETS:
+        out["pickets-" + file] = badge(f, bold, beside, color, False)
+    if stats.get("pickets_stars") is not None:
+        out["pickets-stars-small"] = badge(f, n(stats["pickets_stars"]), "stars", BLOOM, False)
+    now = stats.get("pickets") or {}
+    if now.get("release"):
+        out["pickets-release"] = badge(f, now["release"], "newest release", FROND, False)
+    if now.get("issues") is not None:
+        out["pickets-issues"] = badge(f, n(now["issues"]), "open issue" + ("" if now["issues"] == 1 else "s"), MIST, False)
     return out
 
 

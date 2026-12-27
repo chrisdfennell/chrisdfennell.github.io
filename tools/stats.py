@@ -39,7 +39,7 @@ GARMIN_APPS = {
 }
 
 
-def summarize(repos, pickets_stars, dtm_repos, now_iso, garmin_counts=None):
+def summarize(repos, pickets_stars, dtm_repos, now_iso, garmin_counts=None, pickets=None):
     counts = {}
     for r in repos:
         if r["fork"] or r["private"]:
@@ -51,6 +51,8 @@ def summarize(repos, pickets_stars, dtm_repos, now_iso, garmin_counts=None):
            "pickets_stars": pickets_stars, "dtm_repos": dtm_repos}
     if garmin_counts is not None:
         out["garmin_installs"] = sum(garmin_counts)
+    if pickets is not None:
+        out["pickets"] = pickets
     return out
 
 
@@ -89,14 +91,23 @@ def get(url):
     return items
 
 
+def pickets_now(releases, issues):
+    """Pickets' newest release (drafts don't count) and its open issues (GitHub lists pull requests among them)."""
+    out = [r for r in releases if not r.get("draft")]
+    return {"release": max(out, key=lambda r: r["published_at"])["tag_name"] if out else None,
+            "issues": sum("pull_request" not in i for i in issues)}
+
+
 def main():
     repos = get("https://api.github.com/users/%s/repos?type=owner&per_page=100" % OWNER)
     for r in repos:
         r["releases"] = [] if r["fork"] else get("https://api.github.com/repos/%s/%s/releases?per_page=100" % (OWNER, r["name"]))
     stars = next((r["stargazers_count"] for r in repos if r["name"] == "Pickets"), None)  # None keeps the star slot hidden
     dtm = get("https://api.github.com/orgs/DTM-Mods").get("public_repos", 0)
+    pickets = next((pickets_now(r["releases"], get("https://api.github.com/repos/%s/Pickets/issues?state=open&per_page=100" % OWNER))
+                    for r in repos if r["name"] == "Pickets"), None)
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    stats = summarize(repos, stars, dtm, now, garmin_counts())
+    stats = summarize(repos, stars, dtm, now, garmin_counts(), pickets)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(stats, f, indent=1, sort_keys=True)

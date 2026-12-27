@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
-from stats import summarize  # noqa: E402
+from stats import pickets_now, summarize  # noqa: E402
 
 
 def repo(name, counts, fork=False, private=False):
@@ -37,6 +37,12 @@ class Summarize(unittest.TestCase):
 
     def test_garmin_installs_is_the_sum_of_the_store_floors(self):
         self.assertEqual(self.out["garmin_installs"], 1110)
+
+    def test_pickets_newest_release_and_issues_without_drafts_and_pull_requests(self):
+        rel = [{"tag_name": "v2", "draft": True, "published_at": None}, {"tag_name": "v1.9", "published_at": "2026-12-27T01:00:00Z"},
+               {"tag_name": "v1.8", "published_at": "2026-12-20T01:00:00Z"}]
+        self.assertEqual(pickets_now(rel, [{"number": 1}, {"number": 2, "pull_request": {}}]), {"release": "v1.9", "issues": 1})
+        self.assertEqual(pickets_now([], []), {"release": None, "issues": 0})
 
     def test_no_garmin_line_when_the_store_failed(self):
         out = summarize([], None, 0, "2026-12-06T21:00:00Z", garmin_counts=None)

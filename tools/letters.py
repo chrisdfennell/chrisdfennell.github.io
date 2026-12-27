@@ -7,8 +7,8 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-USED = {"bold": ("rajdhani-700.woff2", "0123456789,+"),
-        "semi": ("rajdhani-600.woff2", " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-&")}
+USED = {"bold": ("rajdhani-700.woff2", "0123456789,+.& ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-"),
+        "semi": ("rajdhani-600.woff2", " ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-&#")}
 out = {}
 for name, (file, chars) in USED.items():
     font = TTFont(os.path.join(ROOT, "fonts", file))
