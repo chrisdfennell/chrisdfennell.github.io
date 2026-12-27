@@ -6,6 +6,387 @@
   "release": "v1.19.1"
  },
  "pickets_stars": 47,
+ "projects": {
+  ".github": {},
+  "Abyss-Watchface": {
+   "downloads": 11,
+   "garmin": 10,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.1.0"
+  },
+  "Aether": {
+   "downloads": 21,
+   "garmin": 1000,
+   "language": "Monkey C",
+   "license": "MIT-0",
+   "release": "v1.0.1"
+  },
+  "AutumnTime-Watchface": {
+   "downloads": 43,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.3.0"
+  },
+  "BLACK_PARAMETER": {
+   "language": "JavaScript"
+  },
+  "Christmas_Joy": {
+   "downloads": 10,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.0.0"
+  },
+  "CornerPost": {
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  "Cribbage-Club": {
+   "language": "Kotlin",
+   "license": "MIT"
+  },
+  "CyberpunkBinary": {
+   "downloads": 21,
+   "garmin": 10,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.5.1"
+  },
+  "Edict": {
+   "language": "C#",
+   "license": "MIT"
+  },
+  "FS25_CourseCorrect": {
+   "downloads": 17,
+   "language": "Lua",
+   "license": "MIT",
+   "release": "v0.5.0.0",
+   "stars": 2
+  },
+  "FileSizeAnalyzerGUI": {
+   "downloads": 40,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v3.1"
+  },
+  "Goat-Watchface": {
+   "downloads": 9,
+   "garmin": 10,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.2.0"
+  },
+  "GoatLab": {
+   "language": "HTML"
+  },
+  "GoatLabSaaS": {
+   "language": "C#",
+   "license": "MIT",
+   "stars": 1
+  },
+  "GridRecon": {
+   "downloads": 10,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.4.2"
+  },
+  "HRBroadcast": {
+   "language": "Kotlin",
+   "license": "MIT"
+  },
+  "HRPeripheral": {
+   "downloads": 24,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.0.10"
+  },
+  "Kontainr": {
+   "docker": 4412,
+   "language": "HTML",
+   "license": "MIT",
+   "release": "v0.0.23",
+   "stars": 1
+  },
+  "LANFileSharing": {
+   "downloads": 21,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.1.0",
+   "stars": 1
+  },
+  "Labby": {
+   "language": "C#",
+   "license": "MIT",
+   "stars": 1
+  },
+  "LabbyTwo": {
+   "downloads": 1368,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.18.0",
+   "stars": 1
+  },
+  "MathMon": {
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  "MyPersonalGit": {
+   "downloads": 14,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.15.112",
+   "stars": 4
+  },
+  "OSINT": {
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  "OpenCommand": {
+   "downloads": 15,
+   "language": "Lua",
+   "license": "MIT",
+   "release": "v0.1.0"
+  },
+  "PassedNote-Watchface": {
+   "downloads": 14,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.4.0"
+  },
+  "Penumbra": {
+   "downloads": 10,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.0.4"
+  },
+  "Pickets": {
+   "downloads": 3095,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.19.1",
+   "stars": 47
+  },
+  "Sanctuary-II-Watchface": {
+   "language": "Monkey C",
+   "license": "MIT"
+  },
+  "Sanctuary-Watchface": {
+   "downloads": 14,
+   "garmin": 10,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.1.0"
+  },
+  "SceneLens": {
+   "license": "MIT"
+  },
+  "SentryKey": {
+   "downloads": 85,
+   "garmin": 10,
+   "language": "Kotlin",
+   "license": "MIT",
+   "release": "v1.2.3",
+   "stars": 1
+  },
+  "Skein": {
+   "downloads": 1616,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v0.5.9"
+  },
+  "SpiritCollector": {
+   "language": "TypeScript",
+   "stars": 1
+  },
+  "Spring-Watchface": {
+   "downloads": 16,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.0.2"
+  },
+  "StarSpangledBanner-Watchface": {
+   "downloads": 14,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.0.1"
+  },
+  "StatPanel": {
+   "downloads": 106,
+   "language": "Lua",
+   "license": "MIT",
+   "release": "v2.5.1"
+  },
+  "SummerTime-Watchface": {
+   "downloads": 13,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.3.2"
+  },
+  "Tamawatchi": {
+   "downloads": 27,
+   "garmin": 1000,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.5.0"
+  },
+  "TankAddon": {
+   "downloads": 8,
+   "language": "Lua",
+   "release": "Update"
+  },
+  "Townstone": {
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  "Tubestead": {
+   "language": "C#",
+   "license": "MIT"
+  },
+  "WearPokeHelper": {
+   "language": "Kotlin"
+  },
+  "WinterTime-Watchface": {
+   "downloads": 17,
+   "garmin": 100,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.4.1"
+  },
+  "WoWAddonIDE": {
+   "downloads": 50,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.3.0",
+   "stars": 2
+  },
+  "WristDex": {
+   "downloads": 16,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v0.1.0"
+  },
+  "ad-tools": {
+   "language": "Python",
+   "license": "MIT",
+   "stars": 5
+  },
+  "arithmetic-helpers": {
+   "language": "HTML"
+  },
+  "ballast-windows": {
+   "downloads": 31,
+   "language": "C#",
+   "license": "GPL-3.0",
+   "release": "v1.4.0"
+  },
+  "chrisdfennell": {},
+  "chrisdfennell.github.io": {
+   "language": "JavaScript"
+  },
+  "claude-b-gone": {
+   "downloads": 3,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.1"
+  },
+  "cribbage-online": {
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  "family-chat-privacy": {},
+  "flashcards": {
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  "gamelaunch-site": {
+   "language": "HTML"
+  },
+  "goatload": {
+   "downloads": 22,
+   "language": "C#",
+   "license": "MIT",
+   "release": "v1.1.2"
+  },
+  "goatload-site": {
+   "language": "HTML"
+  },
+  "goatos": {
+   "docker": 1899,
+   "language": "HTML",
+   "license": "MIT"
+  },
+  "homeweather": {
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  "hubspoke": {
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  "lumina": {
+   "downloads": 760,
+   "language": "JavaScript",
+   "license": "MIT",
+   "release": "v0.8.0"
+  },
+  "lumina-gallery": {
+   "license": "CC0-1.0"
+  },
+  "med-minder": {
+   "downloads": 34,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.5.4"
+  },
+  "nimbus-watchface": {
+   "downloads": 7,
+   "garmin": 10,
+   "language": "Monkey C",
+   "license": "MIT",
+   "release": "v1.0.2"
+  },
+  "paliquor": {
+   "language": "Python",
+   "license": "MIT"
+  },
+  "poe2-filter": {
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  "poe2dps": {
+   "language": "JavaScript",
+   "release": "1"
+  },
+  "rust-and-rivets": {
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  "showthesteps": {
+   "language": "HTML",
+   "release": "v1.23.13",
+   "stars": 1
+  },
+  "steam-library-fetcher": {
+   "language": "JavaScript",
+   "release": "IR",
+   "stars": 2
+  },
+  "vampire-survivors-save-editor": {
+   "language": "Python",
+   "license": "MIT"
+  },
+  "yahtzee": {
+   "language": "JavaScript",
+   "release": "new"
+  }
+ },
  "repos": {
   "Abyss-Watchface": 11,
   "Aether": 21,
@@ -44,5 +425,5 @@
   "nimbus-watchface": 7
  },
  "total": 7582,
- "updated": "2026-12-27T20:50:07Z"
+ "updated": "2026-12-27T20:56:24Z"
 }

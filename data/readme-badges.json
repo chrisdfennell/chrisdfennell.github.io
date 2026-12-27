@@ -1,0 +1,242 @@
+{
+ "android-kotlin-plus-compose": [
+  "Kotlin + Compose",
+  "android"
+ ],
+ "audio-reactive": [
+  "Audio reactive",
+  ""
+ ],
+ "auto-pause": [
+  "Auto-pause",
+  ""
+ ],
+ "blazor-server": [
+  "Server",
+  "Blazor"
+ ],
+ "ble-peripheral-plus-central": [
+  "Peripheral + Central",
+  "BLE"
+ ],
+ "bootstrap-5": [
+  "5",
+  "Bootstrap"
+ ],
+ "build-step-none": [
+  "none",
+  "build step"
+ ],
+ "canvas": [
+  "Canvas",
+  ""
+ ],
+ "categories-6": [
+  "6",
+  "categories"
+ ],
+ "chart-js-charts": [
+  "Charts",
+  "Chart js"
+ ],
+ "ci-cd-auto-release": [
+  "Auto Release",
+  "CI CD"
+ ],
+ "connect-iq-4-0-0-plus": [
+  "4 0 0+",
+  "Connect IQ"
+ ],
+ "data-driven-json": [
+  "JSON",
+  "Data-Driven"
+ ],
+ "data-pok-api": [
+  "Pok API",
+  "data"
+ ],
+ "devices-50-plus-round-watches": [
+  "50+ round watches",
+  "Devices"
+ ],
+ "devices-55-plus-round-watches": [
+  "55+ round watches",
+  "Devices"
+ ],
+ "devices-fenix-tactix-instinct": [
+  "fenix / tactix / Instinct",
+  "Devices"
+ ],
+ "django-5-x": [
+  "5 x",
+  "Django"
+ ],
+ "docker-hub": [
+  "Hub",
+  "Docker"
+ ],
+ "docker-ready": [
+  "ready",
+  "docker"
+ ],
+ "editor-avalonedit": [
+  "AvalonEdit",
+  "Editor"
+ ],
+ "electron-31": [
+  "Electron 31",
+  ""
+ ],
+ "flask-3-x": [
+  "3 x",
+  "flask"
+ ],
+ "garmin-connect-iq-store": [
+  "Connect IQ Store",
+  "Garmin"
+ ],
+ "git-libgit2sharp": [
+  "LibGit2Sharp",
+  "Git"
+ ],
+ "github-octokit": [
+  "Octokit",
+  "GitHub"
+ ],
+ "google-maps-api": [
+  "API",
+  "Google Maps"
+ ],
+ "interface-120007": [
+  "120007",
+  "interface"
+ ],
+ "ios-swift-plus-swiftui": [
+  "Swift + SwiftUI",
+  "ios"
+ ],
+ "license-cc-by-nc-4-0": [
+  "CC BY-NC 4 0",
+  "license"
+ ],
+ "live-site-showthesteps-org": [
+  "showthesteps org",
+  "live site"
+ ],
+ "multi-monitor": [
+  "Multi-monitor",
+  ""
+ ],
+ "net-10-0": [
+  "10 0",
+  "NET"
+ ],
+ "net-8": [
+  "8",
+  "NET"
+ ],
+ "net-8-0": [
+  "8 0",
+  "NET"
+ ],
+ "no-api-keys": [
+  "No API keys",
+  ""
+ ],
+ "phaser-3": [
+  "Phaser 3",
+  ""
+ ],
+ "platform-garmin-android-ios": [
+  "Garmin / Android / iOS",
+  "platform"
+ ],
+ "platform-garmin-connect-iq": [
+  "Garmin Connect IQ",
+  "platform"
+ ],
+ "platform-wear-os": [
+  "Wear OS",
+  "Platform"
+ ],
+ "platform-windows": [
+  "Windows",
+  "Platform"
+ ],
+ "postgresql-optional": [
+  "Optional",
+  "PostgreSQL"
+ ],
+ "prs-welcome": [
+  "welcome",
+  "PRs"
+ ],
+ "python-3-11": [
+  "3 11",
+  "python"
+ ],
+ "sdk-4-0-0-plus": [
+  "4 0 0+",
+  "SDK"
+ ],
+ "sdk-4-2-0-plus": [
+  "4 2 0+",
+  "SDK"
+ ],
+ "self-test-22-000-plus-checks": [
+  "22 000+ checks",
+  "self-test"
+ ],
+ "sensors-heart-rate": [
+  "Heart Rate",
+  "Sensors"
+ ],
+ "sqlite-database": [
+  "Database",
+  "SQLite"
+ ],
+ "sqlite-default": [
+  "Default",
+  "SQLite"
+ ],
+ "target-android-api-23-plus": [
+  "Android API 23+",
+  "Target"
+ ],
+ "tests-342-passing": [
+  "342 passing",
+  "Tests"
+ ],
+ "ui-wpf": [
+  "WPF",
+  "UI"
+ ],
+ "vanilla-js-es5": [
+  "ES5",
+  "vanilla JS"
+ ],
+ "vite": [
+  "Vite",
+  ""
+ ],
+ "watch-monkey-c": [
+  "Monkey C",
+  "watch"
+ ],
+ "windows-10-11": [
+  "10 / 11",
+  "Windows"
+ ],
+ "windows-11": [
+  "Windows 11",
+  ""
+ ],
+ "works-offline-installable": [
+  "installable",
+  "works offline"
+ ],
+ "wpf-desktop": [
+  "Desktop",
+  "WPF"
+ ]
+}

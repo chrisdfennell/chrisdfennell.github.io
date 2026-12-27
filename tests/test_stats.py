@@ -4,7 +4,7 @@ import sys
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
-from stats import pickets_now, summarize  # noqa: E402
+from stats import GARMIN_APPS, GARMIN_REPOS, pickets_now, projects, summarize  # noqa: E402
 
 
 def repo(name, counts, fork=False, private=False):
@@ -43,6 +43,14 @@ class Summarize(unittest.TestCase):
                {"tag_name": "v1.8", "published_at": "2026-12-20T01:00:00Z"}]
         self.assertEqual(pickets_now(rel, [{"number": 1}, {"number": 2, "pull_request": {}}]), {"release": "v1.9", "issues": 1})
         self.assertEqual(pickets_now([], []), {"release": None, "issues": 0})
+
+    def test_projects_leave_out_what_is_not_known(self):
+        self.assertEqual(set(GARMIN_REPOS.values()) - set(GARMIN_APPS), set())
+        r = {"name": "Penumbra", "fork": False, "private": False, "language": "Monkey C", "stargazers_count": 0, "license": {"spdx_id": "MIT"},
+             "releases": [{"tag_name": "v1", "published_at": "2026-01-01T00:00:00Z", "assets": [{"download_count": 7}]}]}
+        bare = {"name": "Bare", "fork": False, "private": False, "language": None, "license": {"spdx_id": "NOASSERTION"}, "releases": []}
+        out = projects([r, bare, dict(r, name="Secret", private=True), dict(r, name="Fork", fork=True)], list(range(1, len(GARMIN_APPS) + 1)))
+        self.assertEqual(out, {"Penumbra": {"downloads": 7, "release": "v1", "language": "Monkey C", "license": "MIT", "garmin": 3}, "Bare": {}})
 
     def test_no_garmin_line_when_the_store_failed(self):
         out = summarize([], None, 0, "2026-12-06T21:00:00Z", garmin_counts=None)

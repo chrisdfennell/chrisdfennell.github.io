@@ -39,6 +39,47 @@ GARMIN_APPS = {
 }
 
 
+# Which repo each store app is, and which repos have a Docker image: their numbers go on the repo's own strip.
+GARMIN_REPOS = {
+    "Goat-Watchface": "Goat Face", "PassedNote-Watchface": "Passed Note", "Penumbra": "Penumbra", "GridRecon": "GridRecon",
+    "SentryKey": "SentryKey", "StarSpangledBanner-Watchface": "Star Spangled Banner", "Spring-Watchface": "Bloom",
+    "WinterTime-Watchface": "Snowfall", "AutumnTime-Watchface": "Autumn", "SummerTime-Watchface": "Summertime",
+    "Tamawatchi": "Tamawatchi", "Abyss-Watchface": "Abyss", "Sanctuary-Watchface": "Sanctuary", "nimbus-watchface": "Nimbus",
+    "Aether": "Aether Luxury Analog", "CyberpunkBinary": "Cyberpunk BCD Binary",
+}
+DOCKER_REPOS = {"Kontainr": "fennch/kontainr", "goatos": "fennch/goatos"}
+
+
+def projects(repos, garmin_counts=None, docker=None):
+    """What each public repo's strip of badges says; a number nobody knows is left out."""
+    garmin = dict(zip(GARMIN_APPS, garmin_counts or []))
+    out = {}
+    for r in repos:
+        if r["fork"] or r["private"]:
+            continue
+        shown = [x for x in r["releases"] if not x.get("draft")]
+        lic = (r.get("license") or {}).get("spdx_id")
+        p = {"downloads": sum(a["download_count"] for x in shown for a in x["assets"]),
+             "release": max(shown, key=lambda x: x["published_at"])["tag_name"] if shown else None,
+             "stars": r.get("stargazers_count"), "language": r.get("language"),
+             "license": None if lic == "NOASSERTION" else lic,
+             "garmin": garmin.get(GARMIN_REPOS.get(r["name"])), "docker": (docker or {}).get(r["name"])}
+        out[r["name"]] = {k: v for k, v in p.items() if v}
+    return out
+
+
+def docker_pulls():
+    out = {}
+    for repo, image in DOCKER_REPOS.items():
+        try:
+            req = urllib.request.Request("https://hub.docker.com/v2/repositories/%s/" % image, headers={"User-Agent": "site-stats"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                out[repo] = int(json.load(r)["pull_count"])
+        except Exception as e:  # never let it stop the GitHub numbers
+            print("Docker Hub skipped for %s: %s" % (repo, e))
+    return out
+
+
 def summarize(repos, pickets_stars, dtm_repos, now_iso, garmin_counts=None, pickets=None):
     counts = {}
     for r in repos:
@@ -107,7 +148,9 @@ def main():
     pickets = next((pickets_now(r["releases"], get("https://api.github.com/repos/%s/Pickets/issues?state=open&per_page=100" % OWNER))
                     for r in repos if r["name"] == "Pickets"), None)
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    stats = summarize(repos, stars, dtm, now, garmin_counts(), pickets)
+    garmin = garmin_counts()
+    stats = summarize(repos, stars, dtm, now, garmin, pickets)
+    stats["projects"] = projects(repos, garmin, docker_pulls())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8", newline="\n") as f:
         json.dump(stats, f, indent=1, sort_keys=True)
