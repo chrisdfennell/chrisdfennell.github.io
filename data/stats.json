@@ -97,7 +97,7 @@
    "license": "MIT"
   },
   "HRPeripheral": {
-   "downloads": 24,
+   "downloads": 25,
    "language": "C#",
    "license": "MIT",
    "release": "v1.0.10"
@@ -164,7 +164,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3095,
+   "downloads": 3115,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -185,7 +185,7 @@
    "license": "MIT"
   },
   "SentryKey": {
-   "downloads": 85,
+   "downloads": 86,
    "garmin": 10,
    "language": "Kotlin",
    "license": "MIT",
@@ -397,16 +397,16 @@
   "FileSizeAnalyzerGUI": 40,
   "Goat-Watchface": 9,
   "GridRecon": 10,
-  "HRPeripheral": 24,
+  "HRPeripheral": 25,
   "LANFileSharing": 21,
   "LabbyTwo": 1368,
   "MyPersonalGit": 14,
   "OpenCommand": 15,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3095,
+  "Pickets": 3115,
   "Sanctuary-Watchface": 14,
-  "SentryKey": 85,
+  "SentryKey": 86,
   "Skein": 1616,
   "Spring-Watchface": 16,
   "StarSpangledBanner-Watchface": 14,
@@ -424,6 +424,6 @@
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7582,
- "updated": "2026-12-27T20:56:24Z"
+ "total": 7604,
+ "updated": "2026-12-27T22:12:35Z"
 }
