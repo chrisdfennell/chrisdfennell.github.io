@@ -103,7 +103,7 @@
    "release": "v1.0.10"
   },
   "Kontainr": {
-   "docker": 4412,
+   "docker": 4414,
    "language": "HTML",
    "license": "MIT",
    "release": "v0.0.23",
@@ -136,7 +136,7 @@
    "downloads": 14,
    "language": "C#",
    "license": "MIT",
-   "release": "v1.15.112",
+   "release": "v1.15.113",
    "stars": 4
   },
   "OSINT": {
@@ -164,7 +164,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3115,
+   "downloads": 3174,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -318,7 +318,7 @@
    "language": "HTML"
   },
   "goatos": {
-   "docker": 1899,
+   "docker": 1900,
    "language": "HTML",
    "license": "MIT"
   },
@@ -331,7 +331,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 760,
+   "downloads": 762,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -363,10 +363,6 @@
   "poe2dps": {
    "language": "JavaScript",
    "release": "1"
-  },
-  "rust-and-rivets": {
-   "language": "TypeScript",
-   "license": "MIT"
   },
   "showthesteps": {
    "language": "HTML",
@@ -404,7 +400,7 @@
   "OpenCommand": 15,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3115,
+  "Pickets": 3174,
   "Sanctuary-Watchface": 14,
   "SentryKey": 86,
   "Skein": 1616,
@@ -420,10 +416,10 @@
   "ballast-windows": 31,
   "claude-b-gone": 3,
   "goatload": 22,
-  "lumina": 760,
+  "lumina": 762,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7604,
- "updated": "2026-12-27T22:12:35Z"
+ "total": 7665,
+ "updated": "2026-12-28T06:17:26Z"
 }
