@@ -144,7 +144,7 @@
    "license": "MIT"
   },
   "OpenCommand": {
-   "downloads": 15,
+   "downloads": 19,
    "language": "Lua",
    "license": "MIT",
    "release": "v0.1.0"
@@ -164,7 +164,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3174,
+   "downloads": 3239,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -331,7 +331,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 762,
+   "downloads": 763,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -397,10 +397,10 @@
   "LANFileSharing": 21,
   "LabbyTwo": 1368,
   "MyPersonalGit": 14,
-  "OpenCommand": 15,
+  "OpenCommand": 19,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3174,
+  "Pickets": 3239,
   "Sanctuary-Watchface": 14,
   "SentryKey": 86,
   "Skein": 1616,
@@ -416,10 +416,10 @@
   "ballast-windows": 31,
   "claude-b-gone": 3,
   "goatload": 22,
-  "lumina": 762,
+  "lumina": 763,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7665,
- "updated": "2026-12-28T06:17:26Z"
+ "total": 7735,
+ "updated": "2026-12-28T16:49:00Z"
 }
