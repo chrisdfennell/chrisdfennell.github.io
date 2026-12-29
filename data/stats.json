@@ -107,7 +107,7 @@
    "license": "MIT"
   },
   "Kontainr": {
-   "docker": 4422,
+   "docker": 4426,
    "language": "HTML",
    "license": "MIT",
    "release": "v0.0.23",
@@ -168,7 +168,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3365,
+   "downloads": 3407,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -197,7 +197,7 @@
    "stars": 1
   },
   "Skein": {
-   "downloads": 1631,
+   "downloads": 1651,
    "language": "C#",
    "license": "MIT",
    "release": "v0.5.9",
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 767,
+   "downloads": 769,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -405,10 +405,10 @@
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3365,
+  "Pickets": 3407,
   "Sanctuary-Watchface": 14,
   "SentryKey": 86,
-  "Skein": 1631,
+  "Skein": 1651,
   "Spring-Watchface": 16,
   "StarSpangledBanner-Watchface": 14,
   "StatPanel": 106,
@@ -421,10 +421,10 @@
   "ballast-windows": 31,
   "claude-b-gone": 3,
   "goatload": 38,
-  "lumina": 767,
+  "lumina": 769,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7899,
- "updated": "2026-12-29T14:57:55Z"
+ "total": 7963,
+ "updated": "2026-12-29T23:32:30Z"
 }
