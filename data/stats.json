@@ -97,10 +97,14 @@
    "license": "MIT"
   },
   "HRPeripheral": {
-   "downloads": 25,
+   "downloads": 26,
    "language": "C#",
    "license": "MIT",
    "release": "v1.0.10"
+  },
+  "HomeAloneHouse3D": {
+   "language": "C#",
+   "license": "MIT"
   },
   "Kontainr": {
    "docker": 4414,
@@ -144,7 +148,7 @@
    "license": "MIT"
   },
   "OpenCommand": {
-   "downloads": 19,
+   "downloads": 21,
    "language": "Lua",
    "license": "MIT",
    "release": "v0.1.0"
@@ -164,7 +168,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3239,
+   "downloads": 3312,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -309,10 +313,10 @@
    "language": "HTML"
   },
   "goatload": {
-   "downloads": 22,
+   "downloads": 36,
    "language": "C#",
    "license": "MIT",
-   "release": "v1.1.2"
+   "release": "v1.1.4"
   },
   "goatload-site": {
    "language": "HTML"
@@ -331,7 +335,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 763,
+   "downloads": 765,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -393,14 +397,14 @@
   "FileSizeAnalyzerGUI": 40,
   "Goat-Watchface": 9,
   "GridRecon": 10,
-  "HRPeripheral": 25,
+  "HRPeripheral": 26,
   "LANFileSharing": 21,
   "LabbyTwo": 1368,
   "MyPersonalGit": 14,
-  "OpenCommand": 19,
+  "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3239,
+  "Pickets": 3312,
   "Sanctuary-Watchface": 14,
   "SentryKey": 86,
   "Skein": 1616,
@@ -415,11 +419,11 @@
   "WristDex": 16,
   "ballast-windows": 31,
   "claude-b-gone": 3,
-  "goatload": 22,
-  "lumina": 763,
+  "goatload": 36,
+  "lumina": 765,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7735,
- "updated": "2026-12-28T16:49:00Z"
+ "total": 7827,
+ "updated": "2026-12-29T01:49:51Z"
 }
