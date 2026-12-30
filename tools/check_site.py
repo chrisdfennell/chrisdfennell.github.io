@@ -18,13 +18,13 @@ SECTIONS = [("home", "mark"), ("pawbulous", "paw"), ("gamelaunch", "controller")
             ("dtm-mods", "tractor"), ("free", "seeds"), ("contact", "badge")]
 HEADINGS = ["Software,", "Pawbulous", "GameLaunch", "DTM Mods", "Take a seed.", "Let's build"]
 LINKS = ["https://pawbulo.us", "https://demo.pawbulo.us/#demo",
-         "https://chrisdfennell.github.io/gamelaunch-site/", "https://youtu.be/tPAfG_3lNWk",
+         "https://play.google.com/store/apps/details?id=com.fennell.gamelaunch", "https://youtu.be/tPAfG_3lNWk",
          "https://dtmmods.com", "https://chrisdfennell.github.io/Pickets/",
          "https://chrisdfennell.github.io/Skein/", "https://showthesteps.org",
          "https://chrisdfennell.github.io/cribbage-online/",
          "https://github.com/chrisdfennell/LabbyTwo/releases/latest",
          "https://github.com/chrisdfennell/lumina/releases/latest",
-         "https://chrisdfennell.github.io/rust-and-rivets/",
+         "https://rust-and-rivets.com/",
          "https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps",
          "https://github.com/chrisdfennell?tab=repositories&language=monkey+c",
          "https://github.com/chrisdfennell", "https://www.youtube.com/@FennellSoftwareSolutions"]
@@ -119,7 +119,7 @@ def check_search_files():
     locs = re.findall(r"<loc>([^<]+)</loc>", sitemap)
     if not locs or locs[0] != SITE:
         problems.append("sitemap does not start with %s" % SITE)
-    problems += ["sitemap address off the site: %s" % u for u in locs if not u.startswith(SITE)]
+    problems += ["sitemap address off the site: %s" % u for u in locs if not u.startswith((SITE, "https://rust-and-rivets.com/"))]
     return problems
 
 
