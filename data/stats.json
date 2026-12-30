@@ -5,7 +5,7 @@
   "issues": 1,
   "release": "v1.19.1"
  },
- "pickets_stars": 47,
+ "pickets_stars": 48,
  "projects": {
   ".github": {},
   "Abyss-Watchface": {
@@ -168,11 +168,11 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3427,
+   "downloads": 3459,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
-   "stars": 47
+   "stars": 48
   },
   "Sanctuary-II-Watchface": {
    "language": "Monkey C",
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 770,
+   "downloads": 776,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -405,7 +405,7 @@
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3427,
+  "Pickets": 3459,
   "Sanctuary-Watchface": 14,
   "SentryKey": 86,
   "Skein": 1653,
@@ -421,10 +421,10 @@
   "ballast-windows": 31,
   "claude-b-gone": 3,
   "goatload": 38,
-  "lumina": 770,
+  "lumina": 776,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 7986,
- "updated": "2026-12-30T06:13:26Z"
+ "total": 8024,
+ "updated": "2026-12-30T14:16:30Z"
 }
