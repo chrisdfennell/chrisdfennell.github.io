@@ -2,7 +2,7 @@
  "dtm_repos": 42,
  "garmin_installs": 3760,
  "pickets": {
-  "issues": 1,
+  "issues": 2,
   "release": "v1.19.1"
  },
  "pickets_stars": 48,
@@ -71,7 +71,7 @@
    "release": "v3.1"
   },
   "Goat-Watchface": {
-   "downloads": 10,
+   "downloads": 12,
    "garmin": 10,
    "language": "Monkey C",
    "license": "MIT",
@@ -126,7 +126,7 @@
    "stars": 1
   },
   "LabbyTwo": {
-   "downloads": 1368,
+   "downloads": 1369,
    "language": "C#",
    "license": "MIT",
    "release": "v1.18.0",
@@ -168,7 +168,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3586,
+   "downloads": 3626,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -189,7 +189,7 @@
    "license": "MIT"
   },
   "SentryKey": {
-   "downloads": 86,
+   "downloads": 87,
    "garmin": 10,
    "language": "Kotlin",
    "license": "MIT",
@@ -208,14 +208,14 @@
    "stars": 1
   },
   "Spring-Watchface": {
-   "downloads": 16,
+   "downloads": 17,
    "garmin": 100,
    "language": "Monkey C",
    "license": "MIT",
    "release": "v1.0.2"
   },
   "StarSpangledBanner-Watchface": {
-   "downloads": 14,
+   "downloads": 15,
    "garmin": 100,
    "language": "Monkey C",
    "license": "MIT",
@@ -258,7 +258,7 @@
    "language": "Kotlin"
   },
   "WinterTime-Watchface": {
-   "downloads": 17,
+   "downloads": 18,
    "garmin": 100,
    "language": "Monkey C",
    "license": "MIT",
@@ -314,7 +314,7 @@
    "language": "HTML"
   },
   "goatload": {
-   "downloads": 75,
+   "downloads": 85,
    "language": "C#",
    "license": "MIT",
    "release": "v1.1.4"
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 786,
+   "downloads": 793,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -396,35 +396,35 @@
   "CyberpunkBinary": 21,
   "FS25_CourseCorrect": 18,
   "FileSizeAnalyzerGUI": 40,
-  "Goat-Watchface": 10,
+  "Goat-Watchface": 12,
   "GridRecon": 10,
   "HRPeripheral": 26,
   "LANFileSharing": 21,
-  "LabbyTwo": 1368,
+  "LabbyTwo": 1369,
   "MyPersonalGit": 14,
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3586,
+  "Pickets": 3626,
   "Sanctuary-Watchface": 14,
-  "SentryKey": 86,
+  "SentryKey": 87,
   "Skein": 1653,
-  "Spring-Watchface": 16,
-  "StarSpangledBanner-Watchface": 14,
+  "Spring-Watchface": 17,
+  "StarSpangledBanner-Watchface": 15,
   "StatPanel": 106,
   "SummerTime-Watchface": 13,
   "Tamawatchi": 27,
   "TankAddon": 8,
-  "WinterTime-Watchface": 17,
+  "WinterTime-Watchface": 18,
   "WoWAddonIDE": 50,
   "WristDex": 16,
   "ballast-windows": 31,
   "claude-b-gone": 3,
-  "goatload": 75,
-  "lumina": 786,
+  "goatload": 85,
+  "lumina": 793,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 8200,
- "updated": "2026-12-31T14:27:14Z"
+ "total": 8264,
+ "updated": "2026-12-31T23:31:47Z"
 }
