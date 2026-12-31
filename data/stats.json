@@ -1,6 +1,6 @@
 {
  "dtm_repos": 42,
- "garmin_installs": 2860,
+ "garmin_installs": 3760,
  "pickets": {
   "issues": 1,
   "release": "v1.19.1"
@@ -71,7 +71,7 @@
    "release": "v3.1"
   },
   "Goat-Watchface": {
-   "downloads": 9,
+   "downloads": 10,
    "garmin": 10,
    "language": "Monkey C",
    "license": "MIT",
@@ -83,7 +83,7 @@
   "GoatLabSaaS": {
    "language": "C#",
    "license": "MIT",
-   "stars": 1
+   "stars": 2
   },
   "GridRecon": {
    "downloads": 10,
@@ -107,7 +107,7 @@
    "license": "MIT"
   },
   "Kontainr": {
-   "docker": 4432,
+   "docker": 4435,
    "language": "HTML",
    "license": "MIT",
    "release": "v0.0.23",
@@ -155,7 +155,7 @@
   },
   "PassedNote-Watchface": {
    "downloads": 14,
-   "garmin": 100,
+   "garmin": 1000,
    "language": "Monkey C",
    "license": "MIT",
    "release": "v1.4.0"
@@ -168,7 +168,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3536,
+   "downloads": 3586,
    "language": "C#",
    "license": "MIT",
    "release": "v1.19.1",
@@ -314,7 +314,7 @@
    "language": "HTML"
   },
   "goatload": {
-   "downloads": 59,
+   "downloads": 75,
    "language": "C#",
    "license": "MIT",
    "release": "v1.1.4"
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 780,
+   "downloads": 786,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -396,7 +396,7 @@
   "CyberpunkBinary": 21,
   "FS25_CourseCorrect": 18,
   "FileSizeAnalyzerGUI": 40,
-  "Goat-Watchface": 9,
+  "Goat-Watchface": 10,
   "GridRecon": 10,
   "HRPeripheral": 26,
   "LANFileSharing": 21,
@@ -405,7 +405,7 @@
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3536,
+  "Pickets": 3586,
   "Sanctuary-Watchface": 14,
   "SentryKey": 86,
   "Skein": 1653,
@@ -420,11 +420,11 @@
   "WristDex": 16,
   "ballast-windows": 31,
   "claude-b-gone": 3,
-  "goatload": 59,
-  "lumina": 780,
+  "goatload": 75,
+  "lumina": 786,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 8127,
- "updated": "2026-12-31T06:12:15Z"
+ "total": 8200,
+ "updated": "2026-12-31T14:27:14Z"
 }
