@@ -2,8 +2,8 @@
  "dtm_repos": 42,
  "garmin_installs": 3760,
  "pickets": {
-  "issues": 2,
-  "release": "v1.19.1"
+  "issues": 1,
+  "release": "v1.20.2"
  },
  "pickets_stars": 48,
  "projects": {
@@ -107,7 +107,7 @@
    "license": "MIT"
   },
   "Kontainr": {
-   "docker": 4435,
+   "docker": 4437,
    "language": "HTML",
    "license": "MIT",
    "release": "v0.0.23",
@@ -168,10 +168,10 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3626,
+   "downloads": 3686,
    "language": "C#",
    "license": "MIT",
-   "release": "v1.19.1",
+   "release": "v1.20.2",
    "stars": 48
   },
   "Sanctuary-II-Watchface": {
@@ -314,7 +314,7 @@
    "language": "HTML"
   },
   "goatload": {
-   "downloads": 85,
+   "downloads": 103,
    "language": "C#",
    "license": "MIT",
    "release": "v1.1.4"
@@ -323,7 +323,7 @@
    "language": "HTML"
   },
   "goatos": {
-   "docker": 1904,
+   "docker": 1905,
    "language": "HTML",
    "license": "MIT"
   },
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 793,
+   "downloads": 795,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -405,7 +405,7 @@
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3626,
+  "Pickets": 3686,
   "Sanctuary-Watchface": 14,
   "SentryKey": 87,
   "Skein": 1653,
@@ -420,11 +420,11 @@
   "WristDex": 16,
   "ballast-windows": 31,
   "claude-b-gone": 3,
-  "goatload": 85,
-  "lumina": 793,
+  "goatload": 103,
+  "lumina": 795,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 8264,
- "updated": "2026-12-31T23:31:47Z"
+ "total": 8344,
+ "updated": "2027-01-01T06:46:38Z"
 }
