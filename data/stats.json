@@ -168,7 +168,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3686,
+   "downloads": 3771,
    "language": "C#",
    "license": "MIT",
    "release": "v1.20.2",
@@ -314,16 +314,16 @@
    "language": "HTML"
   },
   "goatload": {
-   "downloads": 103,
+   "downloads": 123,
    "language": "C#",
    "license": "MIT",
-   "release": "v1.1.4"
+   "release": "v1.1.5"
   },
   "goatload-site": {
    "language": "HTML"
   },
   "goatos": {
-   "docker": 1905,
+   "docker": 1906,
    "language": "HTML",
    "license": "MIT"
   },
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 795,
+   "downloads": 800,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -405,7 +405,7 @@
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3686,
+  "Pickets": 3771,
   "Sanctuary-Watchface": 14,
   "SentryKey": 87,
   "Skein": 1653,
@@ -420,11 +420,11 @@
   "WristDex": 16,
   "ballast-windows": 31,
   "claude-b-gone": 3,
-  "goatload": 103,
-  "lumina": 795,
+  "goatload": 123,
+  "lumina": 800,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 8344,
- "updated": "2027-01-01T06:46:38Z"
+ "total": 8454,
+ "updated": "2027-01-01T19:48:32Z"
 }
