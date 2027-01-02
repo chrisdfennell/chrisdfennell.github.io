@@ -65,21 +65,37 @@ const DRAW = {
     ctx.fillRect(cx + s * 0.15, cy - s * 0.35, s * 0.35, s * 0.14);
     ctx.globalCompositeOperation = 'source-over';
   },
-  // No Bucks Given: a round, fed-up bush on two little legs.
-  bush(ctx, b, S) {
-    const cx = b.x + b.w * 0.5, cy = b.y + b.h * 0.52, s = S * 0.13;
-    ctx.fillStyle = rgb(FROND);
-    for (const [x, y, r] of [[0, 0, 1.9], [-1.5, 0.5, 1.2], [1.5, 0.5, 1.2], [-1.1, -1.2, 1.1], [1.1, -1.2, 1.1], [0, -1.8, 1.0], [-2.1, -0.4, 0.8], [2.1, -0.4, 0.8]]) {
-      ctx.beginPath(); ctx.arc(cx + x * s, cy + y * s, r * s, 0, 6.29); ctx.fill();
+  // Bless You: a round virus with knobs all over and big eyes.
+  virus(ctx, b, S) {
+    const cx = b.x + b.w * 0.5, cy = b.y + b.h * 0.5, s = S * 0.13;
+    ctx.fillStyle = ctx.strokeStyle = rgb(FROND); ctx.lineWidth = s * 0.3; ctx.lineCap = 'round';
+    for (let i = 0; i < 12; i++) {
+      const a = i * Math.PI / 6 + 0.26, x = Math.cos(a), y = Math.sin(a);
+      ctx.beginPath(); ctx.moveTo(cx + x * s * 1.8, cy + y * s * 1.8); ctx.lineTo(cx + x * s * 2.7, cy + y * s * 2.7); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx + x * s * 2.8, cy + y * s * 2.8, s * 0.36, 0, 6.29); ctx.fill();
     }
-    ctx.fillRect(cx - s * 0.75, cy + s * 1.6, s * 0.3, s * 1.1);
-    ctx.fillRect(cx + s * 0.45, cy + s * 1.6, s * 0.3, s * 1.1);
+    ctx.beginPath(); ctx.arc(cx, cy, s * 2, 0, 6.29); ctx.fill();
+    for (const d of [-1, 1]) {
+      ctx.fillStyle = rgb(CREAM); ctx.beginPath(); ctx.arc(cx + d * s * 0.78, cy - s * 0.35, s * 0.7, 0, 6.29); ctx.fill();
+      ctx.globalCompositeOperation = 'destination-out'; ctx.beginPath(); ctx.arc(cx + d * s * 0.68, cy - s * 0.25, s * 0.34, 0, 6.29); ctx.fill();   // the pupils
+      ctx.globalCompositeOperation = 'source-over';
+    }
+    ctx.strokeStyle = rgb(BLOOM); ctx.lineWidth = s * 0.24;
+    ctx.beginPath(); ctx.arc(cx, cy + s * 0.65, s * 0.6, 0.35, Math.PI - 0.35); ctx.stroke();
+  },
+  // The games still growing: a small rocket with its engine on.
+  rocket(ctx, b, S) {
+    const cx = b.x + b.w * 0.5, cy = b.y + b.h * 0.47, s = S * 0.13;
+    ctx.fillStyle = rgb(FROND);
+    ctx.beginPath(); ctx.moveTo(cx, cy - s * 3); ctx.quadraticCurveTo(cx + s * 1.5, cy - s * 1.2, cx + s * 0.95, cy + s * 1.6);
+    ctx.lineTo(cx - s * 0.95, cy + s * 1.6); ctx.quadraticCurveTo(cx - s * 1.5, cy - s * 1.2, cx, cy - s * 3); ctx.fill();
+    for (const d of [-1, 1]) {
+      ctx.beginPath(); ctx.moveTo(cx + d * s * 1.15, cy + s * 0.3); ctx.lineTo(cx + d * s * 2.1, cy + s * 2.3); ctx.lineTo(cx + d * s * 1.05, cy + s * 1.7); ctx.fill();
+    }
+    ctx.fillStyle = rgb(CREAM);
+    ctx.beginPath(); ctx.arc(cx, cy - s * 0.7, s * 0.5, 0, 6.29); ctx.fill();
     ctx.fillStyle = rgb(BLOOM);
-    for (const x of [-0.65, 0.65]) { ctx.beginPath(); ctx.arc(cx + x * s, cy - s * 0.2, s * 0.42, 0, 6.29); ctx.fill(); }
-    ctx.strokeStyle = rgb(CREAM); ctx.lineWidth = s * 0.22; ctx.lineCap = 'round';
-    ctx.beginPath(); ctx.moveTo(cx - s * 1.15, cy - s * 0.95); ctx.lineTo(cx - s * 0.25, cy - s * 0.6); ctx.stroke();   // the brows: had enough
-    ctx.beginPath(); ctx.moveTo(cx + s * 1.15, cy - s * 0.95); ctx.lineTo(cx + s * 0.25, cy - s * 0.6); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(cx - s * 0.5, cy + s * 0.75); ctx.lineTo(cx + s * 0.5, cy + s * 0.75); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx - s * 0.65, cy + s * 1.85); ctx.lineTo(cx + s * 0.65, cy + s * 1.85); ctx.lineTo(cx, cy + s * 3.5); ctx.fill();
   },
   tractor(ctx, b, S) { const s = S * 0.1; tractor(ctx, b.x + b.w * 0.5 - s * 3.25, b.y + b.h * 0.82, s); },
   seeds(ctx, b, S) {

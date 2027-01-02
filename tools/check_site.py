@@ -14,9 +14,9 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://chrisdfennell.github.io/"
-SECTIONS = [("home", "mark"), ("pawbulous", "paw"), ("gamelaunch", "controller"), ("no-bucks-given", "bush"),
-            ("dtm-mods", "tractor"), ("free", "seeds"), ("contact", "badge")]
-HEADINGS = ["Software,", "Pawbulous", "GameLaunch", "DTM Mods", "Take a seed.", "Let's build"]
+SECTIONS = [("home", "mark"), ("pawbulous", "paw"), ("gamelaunch", "controller"),
+            ("bless-you", "virus"), ("games", "rocket"), ("dtm-mods", "tractor"), ("free", "seeds"), ("contact", "badge")]
+HEADINGS = ["Software,", "Pawbulous", "GameLaunch", "Bless You", "Still growing.", "DTM Mods", "Take a seed.", "Let's build"]
 LINKS = ["https://pawbulo.us", "https://demo.pawbulo.us/#demo",
          "https://play.google.com/store/apps/details?id=com.fennell.gamelaunch", "https://youtu.be/tPAfG_3lNWk",
          "https://dtmmods.com", "https://chrisdfennell.github.io/Pickets/",
@@ -24,7 +24,8 @@ LINKS = ["https://pawbulo.us", "https://demo.pawbulo.us/#demo",
          "https://chrisdfennell.github.io/cribbage-online/",
          "https://github.com/chrisdfennell/LabbyTwo/releases/latest",
          "https://github.com/chrisdfennell/lumina/releases/latest",
-         "https://rust-and-rivets.com/",
+         "https://rust-and-rivets.com/", "https://sinforged.com", "https://noairbags.fennellss.com",
+         "https://countyline.fennellss.com", "https://playblessyou.com",
          "https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps",
          "https://github.com/chrisdfennell?tab=repositories&language=monkey+c",
          "https://github.com/chrisdfennell", "https://www.youtube.com/@FennellSoftwareSolutions"]
