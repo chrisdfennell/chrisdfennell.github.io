@@ -168,7 +168,7 @@
    "release": "v1.0.4"
   },
   "Pickets": {
-   "downloads": 3857,
+   "downloads": 3936,
    "language": "C#",
    "license": "MIT",
    "release": "v1.20.3",
@@ -197,7 +197,7 @@
    "stars": 1
   },
   "Skein": {
-   "downloads": 1653,
+   "downloads": 1654,
    "language": "C#",
    "license": "MIT",
    "release": "v0.5.9",
@@ -314,7 +314,7 @@
    "language": "HTML"
   },
   "goatload": {
-   "downloads": 137,
+   "downloads": 138,
    "language": "C#",
    "license": "MIT",
    "release": "v1.1.5"
@@ -336,7 +336,7 @@
    "license": "MIT"
   },
   "lumina": {
-   "downloads": 804,
+   "downloads": 805,
    "language": "JavaScript",
    "license": "MIT",
    "release": "v0.8.0"
@@ -405,10 +405,10 @@
   "OpenCommand": 21,
   "PassedNote-Watchface": 14,
   "Penumbra": 10,
-  "Pickets": 3857,
+  "Pickets": 3936,
   "Sanctuary-Watchface": 14,
   "SentryKey": 87,
-  "Skein": 1653,
+  "Skein": 1654,
   "Spring-Watchface": 17,
   "StarSpangledBanner-Watchface": 15,
   "StatPanel": 106,
@@ -420,11 +420,11 @@
   "WristDex": 16,
   "ballast-windows": 31,
   "claude-b-gone": 3,
-  "goatload": 137,
-  "lumina": 804,
+  "goatload": 138,
+  "lumina": 805,
   "med-minder": 34,
   "nimbus-watchface": 7
  },
- "total": 8558,
- "updated": "2027-01-02T06:01:55Z"
+ "total": 8640,
+ "updated": "2027-01-02T13:37:18Z"
 }
